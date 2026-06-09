@@ -1,0 +1,100 @@
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="css/style.css">
+<title>FAQ - Tentastic</title>
+</head>
+
+<body>
+
+<nav>
+<div><b>TENTASTIC</b></div>
+
+<div>
+<a href="index.html">Start</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">Über uns</a>
+<a href="faq.html">FAQ</a>
+<a href="kontakt.html">Kontakt</a>
+</div>
+</nav>
+
+<div class="page">
+
+<h1>Häufig gestellte Fragen</h1>
+
+<p class="faq-intro">
+Hier finden Sie Antworten auf die häufigsten Fragen rund um Tentastic und unser Smart-Zelt.
+</p>
+
+<div class="faq-item">
+<button class="faq-question">Ist das Zelt wasserdicht?</button>
+<div class="faq-answer">
+<p>Ja. Tentastic wurde für starke Regenfälle und anspruchsvolle Wetterbedingungen entwickelt und bleibt auch bei längerem Niederschlag zuverlässig trocken.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Wie lange dauert der Aufbau?</button>
+<div class="faq-answer">
+<p>Dank unseres automatisierten Systems ist das Zelt innerhalb von rund 30 Sekunden vollständig aufgebaut und einsatzbereit.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Warum ist Tentastic so teuer?</button>
+<div class="faq-answer">
+<p>Tentastic vereint Solarpanels, automatische Aufbau-Technologie, Klimaanlage, Heizung, Smart-Steuerung und hochwertige Materialien in einem einzigen Produkt. Dadurch entsteht ein einzigartiges Premium-Camping-Erlebnis.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Wie lange hält die Batterie?</button>
+<div class="faq-answer">
+<p>Die integrierte Batterie liefert je nach Nutzung bis zu 48 Stunden Energie. Durch die Solarpanels kann die Laufzeit zusätzlich verlängert werden.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Kann das Zelt im Winter genutzt werden?</button>
+<div class="faq-answer">
+<p>Ja. Die integrierte Heizung und die isolierte Konstruktion ermöglichen komfortables Camping auch bei tiefen Temperaturen.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Wie nachhaltig ist Tentastic?</button>
+<div class="faq-answer">
+<p>Unsere Solarpanels, langlebigen Materialien und energieeffizienten Systeme reduzieren den ökologischen Fussabdruck deutlich.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">Wie lange hält das Zelt?</button>
+<div class="faq-answer">
+<p>Bei normaler Nutzung und regelmässiger Pflege ist Tentastic auf eine Lebensdauer von mindestens 15 Jahren ausgelegt.</p>
+</div>
+</div>
+
+</div>
+
+<script>
+const faqs = document.querySelectorAll(".faq-question");
+
+faqs.forEach(button => {
+    button.addEventListener("click", () => {
+        button.classList.toggle("active");
+
+        const answer = button.nextElementSibling;
+
+        if(answer.style.maxHeight){
+            answer.style.maxHeight = null;
+        } else {
+            answer.style.maxHeight = answer.scrollHeight + "px";
+        }
+    });
+});
+</script>
+
+</body>
+</html>
